@@ -733,6 +733,31 @@ h1[id], h2[id], h3[id], h4[id] { scroll-margin-top: 88px; }
 .poster-thumb:focus-visible { outline: 3px solid var(--osa-accent); outline-offset: 3px; }
 .poster-thumb img { display: block; width: 100%; height: auto; }
 
+/* Phones: a row of three or more posters squeezed to one shared height gets
+   too small to read (~115px), so the row becomes a sideways-scrolling strip
+   at a fixed, readable height instead. It bleeds to the screen edges, so the
+   next poster peeking in shows there is more to swipe to. The auto margins
+   centre the strip when it fits; once it overflows they collapse to 0, so
+   the first poster is never cut off (unlike justify-content: center). The
+   padding keeps the hover lift and the shadow from being clipped by the
+   scroll container. */
+@media (max-width: 575.98px) {
+  .poster-wrap {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: .75rem;
+    margin-inline: -.75rem;
+    padding: .25rem .75rem .9rem;
+    gap: .85rem;
+  }
+  .poster-thumb { flex: none; scroll-snap-align: start; }
+  .poster-thumb:first-child { margin-left: auto; }
+  .poster-thumb:last-child { margin-right: auto; }
+  .poster-thumb img { width: auto; height: 260px; }
+}
+
 /* Lightbox: the poster itself is the dialog — no panel, no padding. */
 .poster-modal .modal-content {
   position: relative;

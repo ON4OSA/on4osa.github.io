@@ -126,3 +126,12 @@
   speaker: ON4AML
   topic_nl: Draagbare EME-opstelling (moonbounce)
   topic_en: Portable EME setup (moonbounce)
+
+- start: "2027-03-04T20:00"
+  end: "2027-03-04T22:00"
+  date_label_nl: do 4 mrt 2027
+  location_nl: Volkssterrenwacht Urania, Hove
+  location_en: Urania Public Observatory, Hove
+  speaker: ON9PK
+  topic_nl: "Sommerwire.com: antennes modelleren in je browser"
+  topic_en: "Sommerwire.com: modeling antennas in your browser"

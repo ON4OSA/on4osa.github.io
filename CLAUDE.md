@@ -321,6 +321,9 @@ done
   landscape: each one grows in proportion to its aspect ratio, and the row's
   `max-width` (computed in `home.html` from the sum of the ratios) caps that
   height at 315px. No CSS change is needed for a new poster.
+- On phones (< 576px) the row is a sideways-scrolling strip instead, at a
+  fixed 260px height, so any number of posters stays readable; the next
+  poster peeking in at the edge shows there is more to swipe to.
 - Landscape posters open in a wide (`modal-xl`) lightbox, portrait ones in a
   narrower (`modal-lg`) one.
 - Remove a poster's entry once the event is over. An empty file hides the
